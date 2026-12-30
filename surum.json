@@ -1,9 +1,9 @@
 {
-  "surum": "1.0.1",
-  "kod": 101,
+  "surum": "1.0.2",
+  "kod": 102,
   "apk": "OGZX-SCP.apk",
-  "sha256": "14b3c3b0a8d7612a74611fa6c03875f836ad4efdb0ccf0c98fb24dede412ebfc",
-  "boyut": 577993,
+  "sha256": "4dc76420f96a0861e816f7db41334579036a86827620db8c92032a7aa32e4bde",
+  "boyut": 581761,
   "enAzAndroid": 26,
-  "notlar": "Sunucuyu ana ekrana simge olarak ekleme"
+  "notlar": "Güncelleme sistemi yenilendi, küçük düzeltmeler artık sormadan kuruluyor"
 }
