@@ -1,17 +1,10 @@
 {
-  "surum": "1.0.3",
-  "kod": 103,
+  "surum": "1.0.4",
+  "kod": 104,
   "apk": "OGZX-SCP.apk",
-  "sha256": "69ab82d460b091358d3806aa282be7cc0d84dc40f70be8940abc59b217763dcb",
-  "boyut": 582113,
+  "sha256": "6e328bdf5ac933063c4e872e14f66562737c9c19a0c99324ff0743d676b9196d",
+  "boyut": 591685,
   "enAzAndroid": 26,
-  "notlar": "Denetleme hızlandı",
-  "arayuz": {
-    "kod": 103,
-    "no": 2,
-    "dosya": "arayuz-103-2.zip",
-    "sha256": "745127e0db39e46fcb668942575a04417aa75fe3eefcaa76dcdb1c93f08db073",
-    "imza": "EmhUBpcAX95k713nEoT618ZVON5liBX9uf7OOplGkrZDiyVbdYa0DvYAlabkLMrZAhU6zd9v8pt3FRLkVipm3/fk9x1sUmqMW8U+/6qjNrlCgjxMy7n/kSqjU7vM7wfC5qyGOzEgMdo3Sq8I/ClBwFtYXjYoPmx+OP5056viJva2Nxwjaw5t8EhH7wLW+Bc3PRjEmJtCsyblaJP05PFNGOJBmTlUkI+/Dxmfco9YfnoOZv+S0UPi5sTW7vbhLFCPNDpCsO2Hd+q0Y0MCF6ottQSCCS1YlGPeqG+why0nlItP997qr/KKY9ig5bwSxgzKrctMPqWuSJxO3WYg1IGBHh/ObL59tfZd4Zhswo+7zSs4reD4GgTrZpR2pTGeZRUlhstfVSIbRuRnPfUCJpgjm0mXkNIBd8PdabkqltE0C6rVgUJ81vQrq0NjTsOr60yAnkDRnqZIPhfYgyb6mudx7TShuqF3IIQL4qbteEK75BbiqCo9lVrW3MO93E5mb04J",
-    "notlar": "Çeşitli arayüz hataları düzeltildi"
-  }
+  "notlar": "İngilizce arayüz eklendi, bağlantı takılması giderildi",
+  "notlarEn": "English interface, connection hang fixed"
 }
