@@ -9,11 +9,11 @@
   "notlarEn": "Connection backup added. Most new features now arrive on their own.",
   "arayuz": {
     "kod": 105,
-    "no": 1,
-    "dosya": "arayuz-105-1.zip",
-    "sha256": "df9f95876a1fc6b02f5d7e391a54f57c4607cbb9e4cc0a3126d6755c7d4d5cf8",
-    "imza": "Cb9W4+gWcjHJjlHVtITmlDM4k8vU46tB2xcW+gCkTRXlLHmsCE4mihSu9sBIAxT2mTP/CtGy4tT+dkjAHmJLVNfNvS4985n9uYX3eIsHiA9UMKuD+56zLdIO1HWyaDPM0ApVCPKhn1BtkmUP4Cjj/QjtW/el356hNynK1tu1bqi1Avzy5gVD5dGCxg2Bh8/5ogQ4O0n1r1FJaVqhRIXUebLHuhziMoFHNTtfXXZZTZ4jsGpsc4wSnnjKlb4PVlG8x1d3Atv/cJfCTQpa7diht6tSVFit0n+zVG/b4Ay55KQiwKyAquR6L85flheDpyV1Ae7SPsCKBkFU6q5GZAAEKWju9i1piSrAiuiwVnlJ+//rTXL0z+CfHEZF8pe8ZiIH78QmXeAabHNtCsN90PfrYJpSby/ZYxQSD9lEWqZ4jEqoBd/BrhJLHvPU7w5eHJWUckzwiWTXLdZm9fmZ8tVHoUw+2ZcQ3Ct0O2h+8uMjzIpTkCUKeBEedHRRyaxh9u5W",
-    "notlar": "Yedek artık parolasız kaydediliyor",
-    "notlarEn": "Backups are now saved without a password"
+    "no": 3,
+    "dosya": "arayuz-105-3.zip",
+    "sha256": "2c2a9f11ff2ba27225d81860ff82d02a2b021f2a17a4e483d702770033437272",
+    "imza": "lq0eCXPcXjfjuH6itVrAkYPpkJm1hn7CvsGRtTXIvPniYt4/UHEzqTGAm9HRvT7knCmN+23vsCj48tlurOwu296fev26PwF6aG0g/9lreES0httrYNLLhUbHS14tFuxLYBtI3p3KCEu5XkElfVlf76epmlZLR75jIu/YFm7dewf94vDNcuvFd7vhiEmzTcANaIxfyp8ndZC94cujPCD/ueTTpBhsmXX4hPSCQN/6Chs9pTeZhBg3v1cGYqHD1zBjOMi9isoccmS8ne3aXAGMDhhhDCt0G6bqCTOkSL+WRc9ct3CC8XnJH0gjm+JytdkArJDt1KLX1YAqdL0aK2Xfi6X8oodKVA2wgpb08Yfans/Raf41Ce9/ANI8Ff7/XbEFG7AJBYoIpBnYG6VPmhOFp1sAlQ56CQRRMay0COGFV+ZCM3n8RfSxaiQSO8Vqo4Pc3HPHZmWSqYcUCDed1/TD3P1JaD9i0XFGkQ/U2VpgDc65Kz5LNa9KxdeH0XuNTdeW",
+    "notlar": "Üst çubuğa bağlantıyı kes düğmesi eklendi",
+    "notlarEn": "Disconnect button added to the top bar"
   }
 }
