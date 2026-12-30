@@ -5,5 +5,13 @@
   "sha256": "69ab82d460b091358d3806aa282be7cc0d84dc40f70be8940abc59b217763dcb",
   "boyut": 582113,
   "enAzAndroid": 26,
-  "notlar": "Denetleme hızlandı"
+  "notlar": "Denetleme hızlandı",
+  "arayuz": {
+    "kod": 103,
+    "no": 1,
+    "dosya": "arayuz-103-1.zip",
+    "sha256": "a129491e44cd7ed86a0cdf66a619706a48b7e733c4bc6f296e231f6ee95ae8e8",
+    "imza": "gKVsMkCSA7QEW7akB1RhmcDSOaecbx1oZk1vS4XzuyeKv4tiGH0pYxhhGe6bI3M9Q79mFc/yjU0NMi86U8J5vkNh4dHcPrERhOBqN9LrZ3sc2sMgnRb6kKsUxcqJlHezrxPUscn/3WZURpTFnbqitJp8LseWzd8dsFYfxT/GjkuceHDomZ99Y1As/3XS3E9qaZXo9VogKnvlcH6/LgkBwpWPeC3lTvVIjkSaA+R0o773lwhvTg9WHsRcezr6pEoRpF9pt3m7sRligSUxXN5vMqcLi5m1B5PWWGr4A/G1xS8sPPA/eMVXPRFCCN/mWhfqS0PcdxhtkjoY0o1hEe1ZHhF00i8GzixQs5XzTCgQTakF2R6ePcuMmhVe7vp1s5L+dUkWsJit9BLzv/r5ZJt4xdqA6Ur4Fxqe04Du2ccJKItEAGLZG7Wmb5DH910IerKFIwebskXVG5lAt72UYRNlb5/O/5I++sRc0cUE4y8LEIerljEaLn3uD1xSP0er3zzF",
+    "notlar": "Sunucuya bağlanırken takılma düzeltildi"
+  }
 }
