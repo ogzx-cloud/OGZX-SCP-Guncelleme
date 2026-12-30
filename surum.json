@@ -8,10 +8,10 @@
   "notlar": "Denetleme hızlandı",
   "arayuz": {
     "kod": 103,
-    "no": 1,
-    "dosya": "arayuz-103-1.zip",
-    "sha256": "a129491e44cd7ed86a0cdf66a619706a48b7e733c4bc6f296e231f6ee95ae8e8",
-    "imza": "gKVsMkCSA7QEW7akB1RhmcDSOaecbx1oZk1vS4XzuyeKv4tiGH0pYxhhGe6bI3M9Q79mFc/yjU0NMi86U8J5vkNh4dHcPrERhOBqN9LrZ3sc2sMgnRb6kKsUxcqJlHezrxPUscn/3WZURpTFnbqitJp8LseWzd8dsFYfxT/GjkuceHDomZ99Y1As/3XS3E9qaZXo9VogKnvlcH6/LgkBwpWPeC3lTvVIjkSaA+R0o773lwhvTg9WHsRcezr6pEoRpF9pt3m7sRligSUxXN5vMqcLi5m1B5PWWGr4A/G1xS8sPPA/eMVXPRFCCN/mWhfqS0PcdxhtkjoY0o1hEe1ZHhF00i8GzixQs5XzTCgQTakF2R6ePcuMmhVe7vp1s5L+dUkWsJit9BLzv/r5ZJt4xdqA6Ur4Fxqe04Du2ccJKItEAGLZG7Wmb5DH910IerKFIwebskXVG5lAt72UYRNlb5/O/5I++sRc0cUE4y8LEIerljEaLn3uD1xSP0er3zzF",
-    "notlar": "Sunucuya bağlanırken takılma düzeltildi"
+    "no": 2,
+    "dosya": "arayuz-103-2.zip",
+    "sha256": "745127e0db39e46fcb668942575a04417aa75fe3eefcaa76dcdb1c93f08db073",
+    "imza": "EmhUBpcAX95k713nEoT618ZVON5liBX9uf7OOplGkrZDiyVbdYa0DvYAlabkLMrZAhU6zd9v8pt3FRLkVipm3/fk9x1sUmqMW8U+/6qjNrlCgjxMy7n/kSqjU7vM7wfC5qyGOzEgMdo3Sq8I/ClBwFtYXjYoPmx+OP5056viJva2Nxwjaw5t8EhH7wLW+Bc3PRjEmJtCsyblaJP05PFNGOJBmTlUkI+/Dxmfco9YfnoOZv+S0UPi5sTW7vbhLFCPNDpCsO2Hd+q0Y0MCF6ottQSCCS1YlGPeqG+why0nlItP997qr/KKY9ig5bwSxgzKrctMPqWuSJxO3WYg1IGBHh/ObL59tfZd4Zhswo+7zSs4reD4GgTrZpR2pTGeZRUlhstfVSIbRuRnPfUCJpgjm0mXkNIBd8PdabkqltE0C6rVgUJ81vQrq0NjTsOr60yAnkDRnqZIPhfYgyb6mudx7TShuqF3IIQL4qbteEK75BbiqCo9lVrW3MO93E5mb04J",
+    "notlar": "Çeşitli arayüz hataları düzeltildi"
   }
 }
