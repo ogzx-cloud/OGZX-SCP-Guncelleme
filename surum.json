@@ -9,11 +9,11 @@
   "notlarEn": "Connection backup added. Most new features now arrive on their own.",
   "arayuz": {
     "kod": 105,
-    "no": 8,
-    "dosya": "arayuz-105-8.zip",
-    "sha256": "8694176dd21c3f235d9495f246d7fd0d7ad810c5d32fe3a742bb5621d45fc9ba",
-    "imza": "kUqz9avWrHu4p6PfWmGFm0w9ZiYYWmzxLCabWBKY1BqoA2OOj9U2jpsGXg9TAQM40ZrFFjIESaXHwOQctg8yErfjJt1cgWdV/qbjE1+E8rI/X8pJRIXeP3sRXzumZ3tItyezelVnyncc8o6dfzMfQ0JJg6ZHTLZkQQhWZT0GmSmcGTGvp41MmbnHe0cFUogJnNnmCLORuGWUgU33KK68VngPrTqETrbAUo6rv5cW8b5Wtj7WMH4uF6MpOURrHwmuTa57ydiHLumLynPFVRotGiPJB5HQPTOUTIobApujR3OEAcpKxlV1Hh/p96DgCVX3ubGhuBFWYeIZA1EYCLGZmcMKACxsAiNsT1wwyTpJLA/vztXN7wzQkygGWbuxw1cZQTZWU281WAnoaZFBY2EIththgxWCsby8GCrTgqG+WXBH+ZjoygEQhk2ealwzzweE7I4dAQ9lafHYVkhSABIpS+wYlj9/2C3V/GKcXfIffxHt6HcCmCjyCdMx3D0bkPco",
-    "notlar": "Yeni sunucu eklerken yalnızca IP yazman yeterli: kullanıcı adı root gelir, son girdiğin şifre hatırlanır.",
-    "notlarEn": "To add a server, just enter its IP: the username is root by default and your last password is remembered."
+    "no": 10,
+    "dosya": "arayuz-105-10.zip",
+    "sha256": "8f0a925a6c2b9ed43a1eff62b8412fe8baa9190a23f293f8dc9f3f120dec40f7",
+    "imza": "Jma5qts1sr1nbvvE2pBfv7tmUmpA+qWbmyTjoyOGT6mQj/w27pAwYsSN0N2MTHwUuMvq2EYzAQ1VMfJdh55ednJSGXRFsTpqEH6hXgiY7IHty+uQ6Lhu7Y9pi8FyKs+cIqCg/FI5/gmHhlA48I1apcj42AM2oqVzMk4YSoKjnX0db23CSiGvgOcuUNsDe2bIE9SwiFtd+0O3xdphb242LP+wz+jyFGN26FH4lRgyc7upj20hS27I5Eciq7q8GFslGcU65n9ra8LcDGXRMrh5wulQvhMBgBvtbfitmx0Z1LOsfwencnGYBY6xK3QwwCKxBrj045TmGzewMDtSU9jxIL634W4pac5Oczxy7+l86EiraMVvMvFZ+TN3Shrht6mSbJ/Ia8JvbHwN25bXjNlIKZs7elLTSqNddfiDqSrDkOqIgehPAbvGkIDVBMZ067YF/wBgefDSjn7wupfn5voJLQNconKQzyHK6M9TnMXnwLcKJzRdbQ+8+jlMtkskjasV",
+    "notlar": "Sunucuları gruplara ayırabilirsin. Şifre alanının altına \"Bu şifreyi kaydet\" seçeneği eklendi.",
+    "notlarEn": "Sort your servers into groups. Added a \"Save this password\" option under the password field."
   }
 }
