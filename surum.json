@@ -5,5 +5,13 @@
   "sha256": "4dc76420f96a0861e816f7db41334579036a86827620db8c92032a7aa32e4bde",
   "boyut": 581761,
   "enAzAndroid": 26,
-  "notlar": "Güncelleme sistemi yenilendi, küçük düzeltmeler artık sormadan kuruluyor"
+  "notlar": "Güncelleme sistemi yenilendi, küçük düzeltmeler artık sormadan kuruluyor",
+  "arayuz": {
+    "kod": 102,
+    "no": 1,
+    "dosya": "arayuz-102-1.zip",
+    "sha256": "b722072b94dc22094817339771482bf9583963354b8c892f069996f272a6f747",
+    "imza": "Qpc2IWfmjWboHxqLLwc5NSe5xcR962QzTSdaarw7Sg0P36j8PBCaSyrQaREbLyHjUDND9fmbVNgXIsGdZkpRxogoTeM6Lfo8OZ53LZn0oBSIX83tI2jjBTHhl3HBE0X4jrGmuA3DgWEHgbbBF1A6rboWV/fHQPjMLy9osP2su5WmKHbPlrCrCxG+nuUHwTWlN6pI+yahGdNWyVRbn1JQUxb/PBmX/L/bwsqioZmfn2bwwuZBZrGYHcm9HY2yuzm2ZuYrSyGMLoeFif9imfgEouY9JwoJ7iMfMbwhuNkdqRuCtBPXRmaVqy0H19IGOigfD18vAC4d1uhAMh3ZvHoyF2Xb4O3rpFm2/EFOvrzvFqn/D9BzGWF4DlXstY7hgsOyK1VA4IOoejChKQmFDP9Uta3lnffIOcX2P7/DOAGn35GWs0GTKTkoBQHJm6RyH6MXt2D1wuGbm0HQzzSzkmQsPkO1OiCWz6hNmgNOZM6FS8/6YDBj/I7LuDruwRWjGkwH",
+    "notlar": "Boş klasörde gizli dosyaları gösterme düğmesi"
+  }
 }
