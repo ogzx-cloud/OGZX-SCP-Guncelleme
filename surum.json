@@ -9,11 +9,11 @@
   "notlarEn": "Connection backup added. Most new features now arrive on their own.",
   "arayuz": {
     "kod": 105,
-    "no": 5,
-    "dosya": "arayuz-105-5.zip",
-    "sha256": "f0385778bc98db36d929872c744862a3db934e22bfcbe6a9faa1fe0154b9fad6",
-    "imza": "jzxls7OqBy2o714a0rAl8hw8xh0fwABTF5tISewvvaMdkVVbuVvVUr+ZoKdYn7LShW6kydGIueXGvFe2/Ms3Sk2b/5lA8aQh3log9F3moS4xDXfd5N7jtaVUSDTlc2+M2O1FvRTDcIjgtUaL0oZg9BP3opnxk1/vtMOZtfosi1t39BVGnuSxiKOv4Zvcl0Vx99EWwb/PG7bDqYhpRqvGfpORjCok6Oe13I2CCl3XJ7zzaeCsbK81fROTrHKpXg4MmMWNLqu5+7XuGLbsd5Kt7Z1qBIn27y7+R2hcipGOOJlNRhJ2WNdr3FcVVK30XNSgnVZTc8g6JyPsY36RKB+PnOA9RzXAjKU9IgH2tJDcYkfN80Kh/cDfMiG9FkO3goGhq8ZZ5CNgi8CqAyRmVjYG7REHzzs4SRlGJZcFmN8fN/Kytlix+ZRVonrU4WloVgDLv4/x6PmYPz4Hvfk3m5TZgIMPJ7RsQFQDi7YGNoSa1LkSVtx3tSt6a+A6V6qSye4t",
-    "notlar": "Telefondaki dosyaların görünmemesi düzeltildi: izin kapalıysa uyarı ve İzin ver düğmesi çıkar. 9 yeni özellik de bu pakette.",
-    "notlarEn": "Fixed phone files not showing: a notice and an Allow button appear when file access is off. Also includes the 9 new features."
+    "no": 6,
+    "dosya": "arayuz-105-6.zip",
+    "sha256": "424509b4ed94f37c6fde595980bef4c4e88638b7eda3d7c89765555a20b68e6a",
+    "imza": "a06xL1RZU/d1BWJtyXSJCs6N/nAmya4eN9uqPamiVn5YmTh7GfgT8/Hf3qwnPJIIPBigl7XmmK2Vif2smFdBK0r/R79qhNkPUa1YiNMFG6QXXa1tUtykqjAhCxPxOjW0+pKeogGWgies3pSkfKr0OXZzbFqnUytbcK2Kq0J1uO9OLZye11mCweL2SvmQk4J0q95VRGqFuD5Yq5itLOB+FH9sgcNczERLXZ2yu7mrH8eY5098EgBV+NX4K2gg/KO0jMmg00+6w0KoivBWWxpEy8Xq0G4CAAC8Y9gW33xkO0VM6jndbWjeVlif2uIPykgDfc+lwsQG64AYhFBzFQMVohfV81RedGTds38yo8mz7cTpkf5XTXYJe0l71t3CklaKooY1D39VLiGz7g75KMRoEhaUND2tag+6t8tKnZ7H+3/Gzkv07/GgQMLVZDxEtxQB7gkhYaY+T8F4ivBWsXmZqfv71CDYk8dDGfbc0j/DXXOt75tIkOXLd1jSC//+10TJ",
+    "notlar": "Küçük pencere açıkken arkadaki uygulamadan metin kopyalanamaması düzeltildi.",
+    "notlarEn": "Fixed not being able to copy text from the app behind the floating window."
   }
 }
