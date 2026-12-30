@@ -9,11 +9,11 @@
   "notlarEn": "Connection backup added. Most new features now arrive on their own.",
   "arayuz": {
     "kod": 105,
-    "no": 6,
-    "dosya": "arayuz-105-6.zip",
-    "sha256": "424509b4ed94f37c6fde595980bef4c4e88638b7eda3d7c89765555a20b68e6a",
-    "imza": "a06xL1RZU/d1BWJtyXSJCs6N/nAmya4eN9uqPamiVn5YmTh7GfgT8/Hf3qwnPJIIPBigl7XmmK2Vif2smFdBK0r/R79qhNkPUa1YiNMFG6QXXa1tUtykqjAhCxPxOjW0+pKeogGWgies3pSkfKr0OXZzbFqnUytbcK2Kq0J1uO9OLZye11mCweL2SvmQk4J0q95VRGqFuD5Yq5itLOB+FH9sgcNczERLXZ2yu7mrH8eY5098EgBV+NX4K2gg/KO0jMmg00+6w0KoivBWWxpEy8Xq0G4CAAC8Y9gW33xkO0VM6jndbWjeVlif2uIPykgDfc+lwsQG64AYhFBzFQMVohfV81RedGTds38yo8mz7cTpkf5XTXYJe0l71t3CklaKooY1D39VLiGz7g75KMRoEhaUND2tag+6t8tKnZ7H+3/Gzkv07/GgQMLVZDxEtxQB7gkhYaY+T8F4ivBWsXmZqfv71CDYk8dDGfbc0j/DXXOt75tIkOXLd1jSC//+10TJ",
-    "notlar": "Küçük pencere açıkken arkadaki uygulamadan metin kopyalanamaması düzeltildi.",
-    "notlarEn": "Fixed not being able to copy text from the app behind the floating window."
+    "no": 7,
+    "dosya": "arayuz-105-7.zip",
+    "sha256": "0d3baeae00890981e6b89b257844f69cdd55b088b5d7e99ff8d8648abdef0936",
+    "imza": "IYRCq0r7CCJV9tGtroo1kktGX8QSXMZEmst0weU5Ws2J346UQtAMf5ZYW6OEfFlJSDUQkKG9kbSXeN8z0gS3QZJPc9l2AggNCSNEm1Q7p+wrBNXsR8NsAPjblhVGDcakVp+ohpfGf50WcdhBt2/NbvrakaNJp5oa70gPwE+S0Bdc+vIjFdufjk4k6fq8oGOH0Gjoix91CqVXBkRGFiC+/DngDAqj9D89H8BPSOeuOWJ9EGR+MOoVMvkvhSO7pO2he0iip2F43PSm4GxyOWhUYFLF4a0FQsI4Gt5VUS7T3uyiaTDrk1abTAGWHlsvi0t2VVMqcyjRxlzme/0WQXtzBxoBDeCH567rb9TiU3M20DcIKcR7GWLChesyRY/fbEWS/8HRcfK16KIvV+moINkJiePOYypO7bEDkUgXGsM6spxkDz0Yh///tNPIVshvyOfpTXD4EbTTBQaNHGP32DvVccavpo4GF6iav4Z2F8aB1yAjDx0uCXXGDtCEWvATFfiA",
+    "notlar": "Sessiz hatalar giderildi: internet kesilince sonsuza kadar bekleme, izin kapalıyken eksik aktarma ve eşitleme, sahibi değişen dosyalar ve daha fazlası.",
+    "notlarEn": "Fixed silent failures: waiting forever when the internet drops, incomplete transfers and syncs while file access is off, changed file owners, and more."
   }
 }
