@@ -9,11 +9,11 @@
   "notlarEn": "Connection backup added. Most new features now arrive on their own.",
   "arayuz": {
     "kod": 105,
-    "no": 7,
-    "dosya": "arayuz-105-7.zip",
-    "sha256": "0d3baeae00890981e6b89b257844f69cdd55b088b5d7e99ff8d8648abdef0936",
-    "imza": "IYRCq0r7CCJV9tGtroo1kktGX8QSXMZEmst0weU5Ws2J346UQtAMf5ZYW6OEfFlJSDUQkKG9kbSXeN8z0gS3QZJPc9l2AggNCSNEm1Q7p+wrBNXsR8NsAPjblhVGDcakVp+ohpfGf50WcdhBt2/NbvrakaNJp5oa70gPwE+S0Bdc+vIjFdufjk4k6fq8oGOH0Gjoix91CqVXBkRGFiC+/DngDAqj9D89H8BPSOeuOWJ9EGR+MOoVMvkvhSO7pO2he0iip2F43PSm4GxyOWhUYFLF4a0FQsI4Gt5VUS7T3uyiaTDrk1abTAGWHlsvi0t2VVMqcyjRxlzme/0WQXtzBxoBDeCH567rb9TiU3M20DcIKcR7GWLChesyRY/fbEWS/8HRcfK16KIvV+moINkJiePOYypO7bEDkUgXGsM6spxkDz0Yh///tNPIVshvyOfpTXD4EbTTBQaNHGP32DvVccavpo4GF6iav4Z2F8aB1yAjDx0uCXXGDtCEWvATFfiA",
-    "notlar": "Sessiz hatalar giderildi: internet kesilince sonsuza kadar bekleme, izin kapalıyken eksik aktarma ve eşitleme, sahibi değişen dosyalar ve daha fazlası.",
-    "notlarEn": "Fixed silent failures: waiting forever when the internet drops, incomplete transfers and syncs while file access is off, changed file owners, and more."
+    "no": 8,
+    "dosya": "arayuz-105-8.zip",
+    "sha256": "8694176dd21c3f235d9495f246d7fd0d7ad810c5d32fe3a742bb5621d45fc9ba",
+    "imza": "kUqz9avWrHu4p6PfWmGFm0w9ZiYYWmzxLCabWBKY1BqoA2OOj9U2jpsGXg9TAQM40ZrFFjIESaXHwOQctg8yErfjJt1cgWdV/qbjE1+E8rI/X8pJRIXeP3sRXzumZ3tItyezelVnyncc8o6dfzMfQ0JJg6ZHTLZkQQhWZT0GmSmcGTGvp41MmbnHe0cFUogJnNnmCLORuGWUgU33KK68VngPrTqETrbAUo6rv5cW8b5Wtj7WMH4uF6MpOURrHwmuTa57ydiHLumLynPFVRotGiPJB5HQPTOUTIobApujR3OEAcpKxlV1Hh/p96DgCVX3ubGhuBFWYeIZA1EYCLGZmcMKACxsAiNsT1wwyTpJLA/vztXN7wzQkygGWbuxw1cZQTZWU281WAnoaZFBY2EIththgxWCsby8GCrTgqG+WXBH+ZjoygEQhk2ealwzzweE7I4dAQ9lafHYVkhSABIpS+wYlj9/2C3V/GKcXfIffxHt6HcCmCjyCdMx3D0bkPco",
+    "notlar": "Yeni sunucu eklerken yalnızca IP yazman yeterli: kullanıcı adı root gelir, son girdiğin şifre hatırlanır.",
+    "notlarEn": "To add a server, just enter its IP: the username is root by default and your last password is remembered."
   }
 }
