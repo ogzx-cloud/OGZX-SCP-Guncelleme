@@ -6,5 +6,14 @@
   "boyut": 660117,
   "enAzAndroid": 26,
   "notlar": "Bağlantı yedekleme eklendi. Yenilikler artık çoğunlukla kendiliğinden gelecek.",
-  "notlarEn": "Connection backup added. Most new features now arrive on their own."
+  "notlarEn": "Connection backup added. Most new features now arrive on their own.",
+  "arayuz": {
+    "kod": 105,
+    "no": 1,
+    "dosya": "arayuz-105-1.zip",
+    "sha256": "df9f95876a1fc6b02f5d7e391a54f57c4607cbb9e4cc0a3126d6755c7d4d5cf8",
+    "imza": "Cb9W4+gWcjHJjlHVtITmlDM4k8vU46tB2xcW+gCkTRXlLHmsCE4mihSu9sBIAxT2mTP/CtGy4tT+dkjAHmJLVNfNvS4985n9uYX3eIsHiA9UMKuD+56zLdIO1HWyaDPM0ApVCPKhn1BtkmUP4Cjj/QjtW/el356hNynK1tu1bqi1Avzy5gVD5dGCxg2Bh8/5ogQ4O0n1r1FJaVqhRIXUebLHuhziMoFHNTtfXXZZTZ4jsGpsc4wSnnjKlb4PVlG8x1d3Atv/cJfCTQpa7diht6tSVFit0n+zVG/b4Ay55KQiwKyAquR6L85flheDpyV1Ae7SPsCKBkFU6q5GZAAEKWju9i1piSrAiuiwVnlJ+//rTXL0z+CfHEZF8pe8ZiIH78QmXeAabHNtCsN90PfrYJpSby/ZYxQSD9lEWqZ4jEqoBd/BrhJLHvPU7w5eHJWUckzwiWTXLdZm9fmZ8tVHoUw+2ZcQ3Ct0O2h+8uMjzIpTkCUKeBEedHRRyaxh9u5W",
+    "notlar": "Yedek artık parolasız kaydediliyor",
+    "notlarEn": "Backups are now saved without a password"
+  }
 }
