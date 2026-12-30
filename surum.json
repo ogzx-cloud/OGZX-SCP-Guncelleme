@@ -9,11 +9,11 @@
   "notlarEn": "Connection backup added. Most new features now arrive on their own.",
   "arayuz": {
     "kod": 105,
-    "no": 10,
-    "dosya": "arayuz-105-10.zip",
-    "sha256": "8f0a925a6c2b9ed43a1eff62b8412fe8baa9190a23f293f8dc9f3f120dec40f7",
-    "imza": "Jma5qts1sr1nbvvE2pBfv7tmUmpA+qWbmyTjoyOGT6mQj/w27pAwYsSN0N2MTHwUuMvq2EYzAQ1VMfJdh55ednJSGXRFsTpqEH6hXgiY7IHty+uQ6Lhu7Y9pi8FyKs+cIqCg/FI5/gmHhlA48I1apcj42AM2oqVzMk4YSoKjnX0db23CSiGvgOcuUNsDe2bIE9SwiFtd+0O3xdphb242LP+wz+jyFGN26FH4lRgyc7upj20hS27I5Eciq7q8GFslGcU65n9ra8LcDGXRMrh5wulQvhMBgBvtbfitmx0Z1LOsfwencnGYBY6xK3QwwCKxBrj045TmGzewMDtSU9jxIL634W4pac5Oczxy7+l86EiraMVvMvFZ+TN3Shrht6mSbJ/Ia8JvbHwN25bXjNlIKZs7elLTSqNddfiDqSrDkOqIgehPAbvGkIDVBMZ067YF/wBgefDSjn7wupfn5voJLQNconKQzyHK6M9TnMXnwLcKJzRdbQ+8+jlMtkskjasV",
-    "notlar": "Sunucuları gruplara ayırabilirsin. Şifre alanının altına \"Bu şifreyi kaydet\" seçeneği eklendi.",
-    "notlarEn": "Sort your servers into groups. Added a \"Save this password\" option under the password field."
+    "no": 11,
+    "dosya": "arayuz-105-11.zip",
+    "sha256": "479e3d54ebd499234ad0805cc8470c72a539bd468c7889b4abb2478e7d4ffcf3",
+    "imza": "QQupOiWi7tgXGHqnn5oiRO5tMo3Mbk+yZzXIpRjROFRm8PRT0WkafcerI7c2d8vRmXrRH/j4KeQR50Neial0gYj3gk0YYKM49KNvdEcbZTvjjRmIvA+YXzw8RuQGU84GRzEsFLgPvGSYOJjXpuC7LmFqfS+tH54T0WyFuhAI05lN0rKnwYUsGqn/xQ4V9s1ONjgo4d64G0WQKUNWw5Xu/Q4/o3gVm8FVirIbqr8QGAoZYYsVrPvzgW/rkoz7hV/pWg68V1hpM2PrjJ7836H7fkgXCtWwe5t/BQkkVteEthbZSIDdJJobFat60y6AmR59pj68RPcwKlqV0A25by/+fcoF6JU7AA5REYOhezukvVXGa8zonc/omVGwdT9RemY7FXFzi/WaVnA/vxn0XTtmMA9Px/31L6G75GCjORRnPlFXyRsBJ2a/SVeWffFf+cUtZ30ZMkXgfHRdX+N3bin6ciza96y0D0yGMAQYezaqwkXpamUrrxMAi0u+ZCwtK1Ma",
+    "notlar": "Arayüz düzeltmeleri: dar ekran, yatay ekran ve büyük yazıda kesilen ya da taşan yerler giderildi.",
+    "notlarEn": "Interface fixes: cut-off or overflowing text on narrow and landscape screens and with large text."
   }
 }
