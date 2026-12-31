@@ -9,11 +9,11 @@
   "notlarEn": "Connection backup added. Most new features now arrive on their own.",
   "arayuz": {
     "kod": 105,
-    "no": 12,
-    "dosya": "arayuz-105-12.zip",
-    "sha256": "f572e2f277bd24f920f76b86d3a6cdbf0e66517675171a7e98651c60f86b98ff",
-    "imza": "KA3XKccrSvNf4CRqll8/vRDGLEvevcUUGhDT+O8WEJ0/QqAgK4uw2nkVJVjQ8V6rtNivrMMYeTrZ5RNDwjBaiBNP7+je7X3xHMSQAC8FjYwMHC51WZh72ie2MjijJd7ZdaGzQOMvxp2twi3fOXe57w3ZjqAZZx5hMHrSQxAmtLNK3QgJWQKIQh5tM76xpjEdqWlHoEjIH0DybavUFbrcv+pwkZp9LBNcrDHWXp+2vZfQN61ArisC1hzstyt3puWjmW5ZuHfMgzRGM+3OmJyojRik/bAQjD1Xai+n1nFULG61AWpZVCudAZRND/WoMfIlIz53MPf/G34ZqwSRuf1UOl4kFl3yYPgqCIHK473VKsKvqcpPNd/uuLcSXDlMw0zXNhDzfRg7I0dSekud2r/WShYTdbIAMVDg+tVwpPgO08TcVXzMqeMsZ5qOGhzYvDewrP22tzEPEWulVkwE67Zlc07E0DXyR8+m9J25E1hEkXAq0O1GYcvoBPI+pcAPuu2u",
-    "notlar": "Terminalde yazıya uzun basınca seçip kopyalayabilirsin. Kesilen harfler düzeltildi.",
-    "notlarEn": "Long-press text in the terminal to select and copy it. Fixed cut-off letters."
+    "no": 13,
+    "dosya": "arayuz-105-13.zip",
+    "sha256": "5fb388eb25f0ffde867415c03c6e81b1b303608c80613deeb3e74079040b7bbd",
+    "imza": "X9RYPYF1TvJRrE3t6ukTGQPtOhXK0LC2WIWhWTnFfso6eX82kBi3C0lp8i8IVPrKth8xOW5iXq2mWTr59WGgz/k+/UQi9aRsz8dzIn5DssWM/vdepgilQLhyrxRzE+4aMFz3UGv3kR5xjt5vi+CfLzHl2b6a490WAKI3JBVe0jVW01Zw9n8imEwJueWCHVitcrMhHyODBYIixn6kVYtm8wyeXyTTljZF6Z6afdko5eHSBuvV/Il8bsmPxPTfS0YP6lAekk5HmCdmRxoVtnXsB/gCGhYA+2qTI5Ke8njWAAyhaXqpaqfE8EovcxtO+a9TxK5xAHSyw6MCWeeew1nqBT2iQNkk09ADMsyHsRCbM+JaLtxqN2tWoij0502rA8QFjr3eS+0ShfDtbBGocCYelSH113inittHGt7+sqZ6zNh72P/a+8/qM1VkFzpfXN2pgzkYMyb9HNuprgR4FrYQjoQ6E3aB6QxxvxMKpQng9h9/osPQYu718QVYgC7RUtR+",
+    "notlar": "Başka uygulamadan kopyalanan kod artık terminale düzgün yapışıyor. Ekrana uzun basınca Yapıştır seçeneği çıkıyor.",
+    "notlarEn": "Code copied from another app now pastes correctly into the terminal. Long-pressing the screen now offers Paste."
   }
 }
