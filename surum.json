@@ -9,11 +9,11 @@
   "notlarEn": "Connection backup added. Most new features now arrive on their own.",
   "arayuz": {
     "kod": 105,
-    "no": 11,
-    "dosya": "arayuz-105-11.zip",
-    "sha256": "479e3d54ebd499234ad0805cc8470c72a539bd468c7889b4abb2478e7d4ffcf3",
-    "imza": "QQupOiWi7tgXGHqnn5oiRO5tMo3Mbk+yZzXIpRjROFRm8PRT0WkafcerI7c2d8vRmXrRH/j4KeQR50Neial0gYj3gk0YYKM49KNvdEcbZTvjjRmIvA+YXzw8RuQGU84GRzEsFLgPvGSYOJjXpuC7LmFqfS+tH54T0WyFuhAI05lN0rKnwYUsGqn/xQ4V9s1ONjgo4d64G0WQKUNWw5Xu/Q4/o3gVm8FVirIbqr8QGAoZYYsVrPvzgW/rkoz7hV/pWg68V1hpM2PrjJ7836H7fkgXCtWwe5t/BQkkVteEthbZSIDdJJobFat60y6AmR59pj68RPcwKlqV0A25by/+fcoF6JU7AA5REYOhezukvVXGa8zonc/omVGwdT9RemY7FXFzi/WaVnA/vxn0XTtmMA9Px/31L6G75GCjORRnPlFXyRsBJ2a/SVeWffFf+cUtZ30ZMkXgfHRdX+N3bin6ciza96y0D0yGMAQYezaqwkXpamUrrxMAi0u+ZCwtK1Ma",
-    "notlar": "Arayüz düzeltmeleri: dar ekran, yatay ekran ve büyük yazıda kesilen ya da taşan yerler giderildi.",
-    "notlarEn": "Interface fixes: cut-off or overflowing text on narrow and landscape screens and with large text."
+    "no": 12,
+    "dosya": "arayuz-105-12.zip",
+    "sha256": "f572e2f277bd24f920f76b86d3a6cdbf0e66517675171a7e98651c60f86b98ff",
+    "imza": "KA3XKccrSvNf4CRqll8/vRDGLEvevcUUGhDT+O8WEJ0/QqAgK4uw2nkVJVjQ8V6rtNivrMMYeTrZ5RNDwjBaiBNP7+je7X3xHMSQAC8FjYwMHC51WZh72ie2MjijJd7ZdaGzQOMvxp2twi3fOXe57w3ZjqAZZx5hMHrSQxAmtLNK3QgJWQKIQh5tM76xpjEdqWlHoEjIH0DybavUFbrcv+pwkZp9LBNcrDHWXp+2vZfQN61ArisC1hzstyt3puWjmW5ZuHfMgzRGM+3OmJyojRik/bAQjD1Xai+n1nFULG61AWpZVCudAZRND/WoMfIlIz53MPf/G34ZqwSRuf1UOl4kFl3yYPgqCIHK473VKsKvqcpPNd/uuLcSXDlMw0zXNhDzfRg7I0dSekud2r/WShYTdbIAMVDg+tVwpPgO08TcVXzMqeMsZ5qOGhzYvDewrP22tzEPEWulVkwE67Zlc07E0DXyR8+m9J25E1hEkXAq0O1GYcvoBPI+pcAPuu2u",
+    "notlar": "Terminalde yazıya uzun basınca seçip kopyalayabilirsin. Kesilen harfler düzeltildi.",
+    "notlarEn": "Long-press text in the terminal to select and copy it. Fixed cut-off letters."
   }
 }
